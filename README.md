@@ -109,6 +109,40 @@ Para encerrar:
 ```bash
 docker compose down
 ```
+---
+
+## Testes
+
+### Cenário: Abertura de Conta
+
+1. Inicie o fluxo:
+
+    CLIQUE EM:
+   ```text
+   Quero abrir uma conta
+   ```
+
+2. Informe os dados do cliente:
+
+    ENVIE:
+   ```text
+   Meu nome é Levina Passos e meu CPF é 38888206850
+   ```
+
+### Cenário: Solicitação de Cartão
+1. Solicite um cartão de crédito:
+
+    ENVIE:
+   ```text
+   Quero um cartão de crédito, meu CPF é 38888206850
+   ```
+
+2. Consulte os detalhes do cartão emitido:
+
+    ENVIE:
+   ```text
+   meu cpf é 388.882.068-50 me de os detalhes do cartao
+   ```
 
 ---
 

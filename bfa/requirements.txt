@@ -1,7 +1,6 @@
-fastapi
-uvicorn
-httpx
-python-dotenv
-a2a-sdk
-rank-bm25
-numpy
+fastapi==0.137.2
+httpx==0.28.1
+python-dotenv==1.2.2
+a2a-sdk==1.1.0
+rank-bm25==0.2.2
+numpy==2.4.6
