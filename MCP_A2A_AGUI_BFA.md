@@ -224,6 +224,16 @@ E-mail
 - Auditoria
 - Orquestração de APIs
 
+O BFA é responsável por:
+
+Executar ações para o agente
+Fazer integrações entre recursos e agentes
+Garantir que o agente não contenha regras de negócio na camada agêntica.
+
+Resumo simples:
+Agente → decide
+BFA → executa
+
 ### Benefícios
 
 #### Segurança
